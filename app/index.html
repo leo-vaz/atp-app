@@ -9,7 +9,6 @@
     <meta name="apple-mobile-web-app-capable" content="yes">
 </head>
 <body>
-    <!-- Splash / Login Screen -->
     <div id="screen-login" class="screen active">
         <div class="login-container">
             <div class="logo-area">
@@ -20,109 +19,32 @@
             </div>
             <div class="profile-select">
                 <p class="select-label">Entrar como:</p>
-                <button class="profile-btn" data-profile="student" onclick="selectProfile('student')">
-                    <span class="profile-icon">🎓</span>
-                    <span class="profile-name">Aluno</span>
-                    <span class="profile-desc">Provas, revisao e progresso</span>
-                </button>
-                <button class="profile-btn" data-profile="teacher" onclick="selectProfile('teacher')">
-                    <span class="profile-icon">👩‍🏫</span>
-                    <span class="profile-name">Professor(a)</span>
-                    <span class="profile-desc">Turmas, notas e indicadores</span>
-                </button>
-                <button class="profile-btn" data-profile="parent" onclick="selectProfile('parent')">
-                    <span class="profile-icon">👨‍👩‍👧</span>
-                    <span class="profile-name">Pais</span>
-                    <span class="profile-desc">Status do filho e alertas</span>
-                </button>
+                <button class="profile-btn" onclick="selectProfile('student')"><span class="profile-icon">🎓</span><span class="profile-name">Aluno</span><span class="profile-desc">Provas, revisao e progresso</span></button>
+                <button class="profile-btn" onclick="selectProfile('teacher')"><span class="profile-icon">👩‍🏫</span><span class="profile-name">Professor(a)</span><span class="profile-desc">Turmas, notas e indicadores</span></button>
+                <button class="profile-btn" onclick="selectProfile('parent')"><span class="profile-icon">👨‍👩‍👧</span><span class="profile-name">Pais</span><span class="profile-desc">Status do filho e alertas</span></button>
             </div>
         </div>
     </div>
 
-    <!-- Student Dashboard -->
     <div id="screen-student" class="screen">
         <div class="app-header student-header">
-            <div class="header-left">
-                <span class="greeting">Ola, Ana! 👋</span>
-                <span class="date-label" id="student-date"></span>
-            </div>
-            <div class="header-right">
-                <div class="xp-badge">⭐ 1.250 XP</div>
-                <div class="streak-badge">🔥 7 dias</div>
-            </div>
+            <div class="header-left"><span class="greeting">Ola, Ana! 👋</span><span class="date-label" id="student-date"></span></div>
+            <div class="header-right"><div class="xp-badge">⭐ 1.250 XP</div><div class="streak-badge">🔥 7 dias</div></div>
         </div>
         <div class="app-content">
-            <!-- Upcoming Tests Alert -->
-            <div class="alert-card urgent">
-                <div class="alert-icon">⚠️</div>
-                <div class="alert-text">
-                    <strong>Prova de Matematica amanha!</strong>
-                    <span>Cap. 7 — Equacoes do 2o grau</span>
-                </div>
-                <button class="btn-review" onclick="showReview()">Revisar</button>
-            </div>
-
-            <!-- Progress Ring -->
+            <div class="alert-card urgent"><div class="alert-icon">⚠️</div><div class="alert-text"><strong>Prova de Matematica amanha!</strong><span>Cap. 7 — Equacoes do 2o grau</span></div><button class="btn-review" onclick="showReview()">Revisar</button></div>
             <div class="section-title">Seu Progresso Semanal</div>
             <div class="progress-cards">
-                <div class="progress-card">
-                    <div class="ring" style="--progress: 75; --color: #6C63FF;">
-                        <span>75%</span>
-                    </div>
-                    <div class="progress-label">Materias em dia</div>
-                </div>
-                <div class="progress-card">
-                    <div class="ring" style="--progress: 60; --color: #FF6B6B;">
-                        <span>3/5</span>
-                    </div>
-                    <div class="progress-label">Atividades feitas</div>
-                </div>
-                <div class="progress-card">
-                    <div class="ring" style="--progress: 85; --color: #4CAF50;">
-                        <span>8.5</span>
-                    </div>
-                    <div class="progress-label">Media geral</div>
-                </div>
+                <div class="progress-card"><div class="ring" style="--progress: 75; --color: #6C63FF;"><span>75%</span></div><div class="progress-label">Materias em dia</div></div>
+                <div class="progress-card"><div class="ring" style="--progress: 60; --color: #FF6B6B;"><span>3/5</span></div><div class="progress-label">Atividades feitas</div></div>
+                <div class="progress-card"><div class="ring" style="--progress: 85; --color: #4CAF50;"><span>8.5</span></div><div class="progress-label">Media geral</div></div>
             </div>
-
-            <!-- Calendar -->
             <div class="section-title">Calendario de Provas</div>
             <div class="calendar-list">
-                <div class="cal-item urgent">
-                    <div class="cal-date"><span class="cal-day">05</span><span class="cal-month">MAR</span></div>
-                    <div class="cal-info">
-                        <strong>Matematica</strong>
-                        <span>Equacoes do 2o grau • Cap. 7</span>
-                    </div>
-                    <div class="cal-tag tag-prova">Prova</div>
-                </div>
-                <div class="cal-item">
-                    <div class="cal-date"><span class="cal-day">08</span><span class="cal-month">MAR</span></div>
-                    <div class="cal-info">
-                        <strong>Portugues</strong>
-                        <span>Redacao argumentativa</span>
-                    </div>
-                    <div class="cal-tag tag-trabalho">Trabalho</div>
-                </div>
-                <div class="cal-item">
-                    <div class="cal-date"><span class="cal-day">12</span><span class="cal-month">MAR</span></div>
-                    <div class="cal-info">
-                        <strong>Ciencias</strong>
-                        <span>Sistema digestorio • Cap. 4-5</span>
-                    </div>
-                    <div class="cal-tag tag-prova">Prova</div>
-                </div>
-                <div class="cal-item">
-                    <div class="cal-date"><span class="cal-day">15</span><span class="cal-month">MAR</span></div>
-                    <div class="cal-info">
-                        <strong>Historia</strong>
-                        <span>Revolucao Industrial</span>
-                    </div>
-                    <div class="cal-tag tag-trabalho">Trabalho</div>
-                </div>
+                <div class="cal-item urgent"><div class="cal-date"><span class="cal-day">05</span><span class="cal-month">MAR</span></div><div class="cal-info"><strong>Matematica</strong><span>Equacoes do 2o grau</span></div><div class="cal-tag tag-prova">Prova</div></div>
+                <div class="cal-item"><div class="cal-date"><span class="cal-day">08</span><span class="cal-month">MAR</span></div><div class="cal-info"><strong>Portugues</strong><span>Redacao argumentativa</span></div><div class="cal-tag tag-trabalho">Trabalho</div></div>
+                <div class="cal-item"><div class="cal-date"><span class="cal-day">12</span><span class="cal-month">MAR</span></div><div class="cal-info"><strong>Ciencias</strong><span>Sistema digestorio</span></div><div class="cal-tag tag-prova">Prova</div></div>
             </div>
-
-            <!-- Gamification -->
             <div class="section-title">Conquistas</div>
             <div class="badges-row">
                 <div class="badge earned">🏆<span>Primeira revisao</span></div>
@@ -132,298 +54,86 @@
                 <div class="badge locked">🚀<span>Top 3 turma</span></div>
             </div>
         </div>
-
-        <!-- Review Modal -->
         <div id="review-modal" class="modal">
             <div class="modal-content">
-                <div class="modal-header">
-                    <h3>📝 Revisao — Matematica</h3>
-                    <button class="close-btn" onclick="closeReview()">✕</button>
-                </div>
+                <div class="modal-header"><h3>📝 Revisao — Matematica</h3><button class="close-btn" onclick="closeReview()">✕</button></div>
                 <div class="modal-body">
-                    <div class="review-topic">
-                        <h4>Equacoes do 2o Grau</h4>
-                        <p>Uma equacao do 2o grau tem a forma <strong>ax² + bx + c = 0</strong>, onde a ≠ 0.</p>
-                        <div class="formula-box">
-                            <strong>Formula de Bhaskara:</strong><br>
-                            x = (-b ± √(b²-4ac)) / 2a
-                        </div>
-                    </div>
-                    <div class="flashcard">
-                        <div class="flashcard-front" onclick="this.classList.toggle('flipped')">
-                            <p class="flash-q">Qual o discriminante (delta) de x² - 5x + 6 = 0?</p>
-                            <p class="flash-hint">Toque para ver a resposta</p>
-                            <p class="flash-a">Δ = 25 - 24 = 1 → Duas raizes reais: x=2 e x=3</p>
-                        </div>
-                    </div>
-                    <div class="review-progress">
-                        <div class="review-bar"><div class="review-fill" style="width:40%"></div></div>
-                        <span>2 de 5 topicos revisados</span>
-                    </div>
+                    <div class="review-topic"><h4>Equacoes do 2o Grau</h4><p>Uma equacao do 2o grau tem a forma <strong>ax² + bx + c = 0</strong>, onde a ≠ 0.</p><div class="formula-box"><strong>Formula de Bhaskara:</strong><br>x = (-b ± √(b²-4ac)) / 2a</div></div>
+                    <div class="flashcard"><div class="flashcard-front" onclick="this.classList.toggle('flipped')"><p class="flash-q">Qual o discriminante (delta) de x² - 5x + 6 = 0?</p><p class="flash-hint">Toque para ver a resposta</p><p class="flash-a">Δ = 25 - 24 = 1 → Duas raizes reais: x=2 e x=3</p></div></div>
+                    <div class="review-progress"><div class="review-bar"><div class="review-fill" style="width:40%"></div></div><span>2 de 5 topicos revisados</span></div>
                 </div>
             </div>
         </div>
     </div>
 
-    <!-- Teacher Dashboard -->
     <div id="screen-teacher" class="screen">
         <div class="app-header teacher-header">
-            <div class="header-left">
-                <span class="greeting">Ola, Prof. Amanda! 👋</span>
-                <span class="date-label" id="teacher-date"></span>
-            </div>
-            <div class="header-right">
-                <button class="icon-btn" onclick="showNotifications()">🔔<span class="notif-dot"></span></button>
-            </div>
+            <div class="header-left"><span class="greeting">Ola, Prof. Amanda! 👋</span><span class="date-label" id="teacher-date"></span></div>
+            <div class="header-right"><button class="icon-btn" onclick="showNotifications()">🔔<span class="notif-dot"></span></button></div>
         </div>
         <div class="app-content">
-            <!-- Quick Actions -->
             <div class="quick-actions">
-                <button class="qa-btn" onclick="showTab('attendance')">
-                    <span class="qa-icon">✅</span><span>Presenca</span>
-                </button>
-                <button class="qa-btn" onclick="showTab('grades')">
-                    <span class="qa-icon">📊</span><span>Notas</span>
-                </button>
-                <button class="qa-btn" onclick="showTab('plan')">
-                    <span class="qa-icon">📋</span><span>Plano</span>
-                </button>
-                <button class="qa-btn" onclick="showTab('alerts')">
-                    <span class="qa-icon">⚡</span><span>Alertas</span>
-                </button>
+                <button class="qa-btn" onclick="showTab('attendance')"><span class="qa-icon">✅</span><span>Presenca</span></button>
+                <button class="qa-btn" onclick="showTab('grades')"><span class="qa-icon">📊</span><span>Notas</span></button>
+                <button class="qa-btn" onclick="showTab('plan')"><span class="qa-icon">📋</span><span>Plano</span></button>
+                <button class="qa-btn" onclick="showTab('alerts')"><span class="qa-icon">⚡</span><span>Alertas</span></button>
             </div>
-
-            <!-- Today's Classes -->
             <div class="section-title">Aulas de Hoje</div>
             <div class="class-list">
-                <div class="class-item done">
-                    <div class="class-time">07:30</div>
-                    <div class="class-info">
-                        <strong>8o A — Matematica</strong>
-                        <span>Equacoes do 2o grau (exercicios)</span>
-                    </div>
-                    <div class="class-status">✅</div>
-                </div>
-                <div class="class-item current">
-                    <div class="class-time">09:15</div>
-                    <div class="class-info">
-                        <strong>9o B — Matematica</strong>
-                        <span>Funcoes — Introducao</span>
-                    </div>
-                    <div class="class-status live">AO VIVO</div>
-                </div>
-                <div class="class-item">
-                    <div class="class-time">10:45</div>
-                    <div class="class-info">
-                        <strong>7o C — Matematica</strong>
-                        <span>Razao e proporcao</span>
-                    </div>
-                    <div class="class-status">—</div>
-                </div>
+                <div class="class-item done"><div class="class-time">07:30</div><div class="class-info"><strong>8o A — Matematica</strong><span>Equacoes do 2o grau</span></div><div class="class-status">✅</div></div>
+                <div class="class-item current"><div class="class-time">09:15</div><div class="class-info"><strong>9o B — Matematica</strong><span>Funcoes — Introducao</span></div><div class="class-status live">AO VIVO</div></div>
+                <div class="class-item"><div class="class-time">10:45</div><div class="class-info"><strong>7o C — Matematica</strong><span>Razao e proporcao</span></div><div class="class-status">—</div></div>
             </div>
-
-            <!-- Student Alerts -->
             <div class="section-title">⚡ Alunos que Precisam de Atencao</div>
             <div class="student-alerts">
-                <div class="student-alert risk-high">
-                    <div class="sa-avatar">PH</div>
-                    <div class="sa-info">
-                        <strong>Pedro Henrique — 8o A</strong>
-                        <span>Media caiu de 7.5 para 5.2 (ultimos 2 meses)</span>
-                    </div>
-                    <div class="risk-tag high">Alto risco</div>
-                </div>
-                <div class="student-alert risk-medium">
-                    <div class="sa-avatar">JS</div>
-                    <div class="sa-info">
-                        <strong>Julia Santos — 9o B</strong>
-                        <span>3 faltas consecutivas na ultima semana</span>
-                    </div>
-                    <div class="risk-tag medium">Atencao</div>
-                </div>
-                <div class="student-alert risk-low">
-                    <div class="sa-avatar">LF</div>
-                    <div class="sa-info">
-                        <strong>Lucas Ferreira — 7o C</strong>
-                        <span>Nao entregou 2 atividades</span>
-                    </div>
-                    <div class="risk-tag low">Monitorar</div>
-                </div>
+                <div class="student-alert risk-high"><div class="sa-avatar">PH</div><div class="sa-info"><strong>Pedro Henrique — 8o A</strong><span>Media caiu de 7.5 para 5.2</span></div><div class="risk-tag high">Alto risco</div></div>
+                <div class="student-alert risk-medium"><div class="sa-avatar">JS</div><div class="sa-info"><strong>Julia Santos — 9o B</strong><span>3 faltas consecutivas</span></div><div class="risk-tag medium">Atencao</div></div>
+                <div class="student-alert risk-low"><div class="sa-avatar">LF</div><div class="sa-info"><strong>Lucas Ferreira — 7o C</strong><span>Nao entregou 2 atividades</span></div><div class="risk-tag low">Monitorar</div></div>
             </div>
-
-            <!-- Class Performance -->
             <div class="section-title">Desempenho por Turma</div>
             <div class="performance-grid">
-                <div class="perf-card">
-                    <div class="perf-class">8o A</div>
-                    <div class="perf-bar-container">
-                        <div class="perf-bar" style="width:78%; background:#4CAF50;">78%</div>
-                    </div>
-                    <div class="perf-detail">32 alunos • Media 7.8</div>
-                </div>
-                <div class="perf-card">
-                    <div class="perf-class">9o B</div>
-                    <div class="perf-bar-container">
-                        <div class="perf-bar" style="width:65%; background:#FF9800;">65%</div>
-                    </div>
-                    <div class="perf-detail">28 alunos • Media 6.5</div>
-                </div>
-                <div class="perf-card">
-                    <div class="perf-class">7o C</div>
-                    <div class="perf-bar-container">
-                        <div class="perf-bar" style="width:82%; background:#4CAF50;">82%</div>
-                    </div>
-                    <div class="perf-detail">30 alunos • Media 8.2</div>
-                </div>
+                <div class="perf-card"><div class="perf-class">8o A</div><div class="perf-bar-container"><div class="perf-bar" style="width:78%; background:#4CAF50;">78%</div></div><div class="perf-detail">32 alunos • Media 7.8</div></div>
+                <div class="perf-card"><div class="perf-class">9o B</div><div class="perf-bar-container"><div class="perf-bar" style="width:65%; background:#FF9800;">65%</div></div><div class="perf-detail">28 alunos • Media 6.5</div></div>
+                <div class="perf-card"><div class="perf-class">7o C</div><div class="perf-bar-container"><div class="perf-bar" style="width:82%; background:#4CAF50;">82%</div></div><div class="perf-detail">30 alunos • Media 8.2</div></div>
             </div>
         </div>
     </div>
 
-    <!-- Parent Dashboard -->
     <div id="screen-parent" class="screen">
         <div class="app-header parent-header">
-            <div class="header-left">
-                <span class="greeting">Ola, Mariana! 👋</span>
-                <span class="date-label" id="parent-date"></span>
-            </div>
-            <div class="header-right">
-                <button class="icon-btn">💬<span class="notif-dot"></span></button>
-            </div>
+            <div class="header-left"><span class="greeting">Ola, Mariana! 👋</span><span class="date-label" id="parent-date"></span></div>
+            <div class="header-right"><button class="icon-btn">💬<span class="notif-dot"></span></button></div>
         </div>
         <div class="app-content">
-            <!-- Child Status Card -->
             <div class="child-card">
-                <div class="child-header">
-                    <div class="child-avatar">AB</div>
-                    <div class="child-info">
-                        <strong>Ana Beatriz</strong>
-                        <span>8o ano A — Ensino Fundamental II</span>
-                    </div>
-                    <div class="status-dot online"></div>
-                </div>
+                <div class="child-header"><div class="child-avatar">AB</div><div class="child-info"><strong>Ana Beatriz</strong><span>8o ano A — Ensino Fundamental II</span></div><div class="status-dot online"></div></div>
                 <div class="child-stats">
-                    <div class="child-stat">
-                        <div class="cs-value good">8.5</div>
-                        <div class="cs-label">Media Geral</div>
-                    </div>
-                    <div class="child-stat">
-                        <div class="cs-value">96%</div>
-                        <div class="cs-label">Frequencia</div>
-                    </div>
-                    <div class="child-stat">
-                        <div class="cs-value">7 🔥</div>
-                        <div class="cs-label">Dias de estudo</div>
-                    </div>
+                    <div class="child-stat"><div class="cs-value good">8.5</div><div class="cs-label">Media Geral</div></div>
+                    <div class="child-stat"><div class="cs-value">96%</div><div class="cs-label">Frequencia</div></div>
+                    <div class="child-stat"><div class="cs-value">7 🔥</div><div class="cs-label">Dias de estudo</div></div>
                 </div>
             </div>
-
-            <!-- Alerts -->
             <div class="section-title">📢 Avisos Recentes</div>
             <div class="parent-alerts">
-                <div class="p-alert info">
-                    <div class="p-alert-icon">📝</div>
-                    <div class="p-alert-content">
-                        <strong>Prova de Matematica amanha (05/03)</strong>
-                        <span>Cap. 7 — Equacoes do 2o grau. Ana ja revisou 40% do conteudo na plataforma.</span>
-                        <div class="p-alert-time">Hoje, 14:30</div>
-                    </div>
-                </div>
-                <div class="p-alert positive">
-                    <div class="p-alert-icon">🌟</div>
-                    <div class="p-alert-content">
-                        <strong>Ana tirou 9.5 em Ciencias!</strong>
-                        <span>Nota acima da media da turma (7.2). Parabens pelo esforco!</span>
-                        <div class="p-alert-time">Ontem, 16:00</div>
-                    </div>
-                </div>
-                <div class="p-alert warning">
-                    <div class="p-alert-icon">⚠️</div>
-                    <div class="p-alert-content">
-                        <strong>Trabalho de Portugues pendente</strong>
-                        <span>Redacao argumentativa — prazo: 08/03. Ana ainda nao comecou.</span>
-                        <div class="p-alert-time">02/03, 10:00</div>
-                    </div>
-                </div>
+                <div class="p-alert info"><div class="p-alert-icon">📝</div><div class="p-alert-content"><strong>Prova de Matematica amanha (05/03)</strong><span>Ana ja revisou 40% do conteudo na plataforma.</span><div class="p-alert-time">Hoje, 14:30</div></div></div>
+                <div class="p-alert positive"><div class="p-alert-icon">🌟</div><div class="p-alert-content"><strong>Ana tirou 9.5 em Ciencias!</strong><span>Nota acima da media da turma (7.2).</span><div class="p-alert-time">Ontem, 16:00</div></div></div>
+                <div class="p-alert warning"><div class="p-alert-icon">⚠️</div><div class="p-alert-content"><strong>Trabalho de Portugues pendente</strong><span>Redacao argumentativa — prazo: 08/03.</span><div class="p-alert-time">02/03, 10:00</div></div></div>
             </div>
-
-            <!-- Grade Calculator -->
             <div class="section-title">📊 Calculadora de Media</div>
             <div class="grade-calc">
-                <div class="gc-subject">
-                    <div class="gc-name">Matematica</div>
-                    <div class="gc-grades">
-                        <span class="gc-grade">P1: 7.0</span>
-                        <span class="gc-grade">P2: 8.5</span>
-                        <span class="gc-grade pending">P3: ?</span>
-                    </div>
-                    <div class="gc-need">Precisa tirar <strong>6.5+</strong> na P3 para passar</div>
-                    <div class="gc-bar"><div class="gc-fill safe" style="width:77%"></div></div>
-                </div>
-                <div class="gc-subject">
-                    <div class="gc-name">Portugues</div>
-                    <div class="gc-grades">
-                        <span class="gc-grade">P1: 6.0</span>
-                        <span class="gc-grade">P2: 5.5</span>
-                        <span class="gc-grade pending">P3: ?</span>
-                    </div>
-                    <div class="gc-need">Precisa tirar <strong>9.5+</strong> na P3 para passar</div>
-                    <div class="gc-bar"><div class="gc-fill danger" style="width:38%"></div></div>
-                </div>
-                <div class="gc-subject">
-                    <div class="gc-name">Ciencias</div>
-                    <div class="gc-grades">
-                        <span class="gc-grade">P1: 8.0</span>
-                        <span class="gc-grade">P2: 9.5</span>
-                        <span class="gc-grade pending">P3: ?</span>
-                    </div>
-                    <div class="gc-need">Ja garantiu a media! Qualquer nota acima de <strong>3.5</strong></div>
-                    <div class="gc-bar"><div class="gc-fill safe" style="width:92%"></div></div>
-                </div>
-            </div>
-
-            <!-- Tips -->
-            <div class="section-title">💡 Como Ajudar em Casa</div>
-            <div class="tips-list">
-                <div class="tip-card">
-                    <div class="tip-icon">📐</div>
-                    <div class="tip-content">
-                        <strong>Matematica — Equacoes</strong>
-                        <span>Pergunte a Ana para te explicar a formula de Bhaskara. Ensinar consolida o aprendizado!</span>
-                    </div>
-                </div>
-                <div class="tip-card">
-                    <div class="tip-icon">✍️</div>
-                    <div class="tip-content">
-                        <strong>Portugues — Redacao</strong>
-                        <span>Ajude Ana a escolher um tema que ela se interessa. Discutir o tema em familia ajuda na argumentacao.</span>
-                    </div>
-                </div>
+                <div class="gc-subject"><div class="gc-name">Matematica</div><div class="gc-grades"><span class="gc-grade">P1: 7.0</span><span class="gc-grade">P2: 8.5</span><span class="gc-grade pending">P3: ?</span></div><div class="gc-need">Precisa tirar <strong>6.5+</strong> na P3</div><div class="gc-bar"><div class="gc-fill safe" style="width:77%"></div></div></div>
+                <div class="gc-subject"><div class="gc-name">Portugues</div><div class="gc-grades"><span class="gc-grade">P1: 6.0</span><span class="gc-grade">P2: 5.5</span><span class="gc-grade pending">P3: ?</span></div><div class="gc-need">Precisa tirar <strong>9.5+</strong> na P3</div><div class="gc-bar"><div class="gc-fill danger" style="width:38%"></div></div></div>
+                <div class="gc-subject"><div class="gc-name">Ciencias</div><div class="gc-grades"><span class="gc-grade">P1: 8.0</span><span class="gc-grade">P2: 9.5</span><span class="gc-grade pending">P3: ?</span></div><div class="gc-need">Ja garantiu a media! Qualquer nota acima de <strong>3.5</strong></div><div class="gc-bar"><div class="gc-fill safe" style="width:92%"></div></div></div>
             </div>
         </div>
     </div>
 
-    <!-- Bottom Navigation -->
     <nav id="bottom-nav" class="bottom-nav hidden">
-        <button class="nav-btn active" data-tab="home" onclick="switchTab('home')">
-            <span class="nav-icon">🏠</span>
-            <span class="nav-label">Inicio</span>
-        </button>
-        <button class="nav-btn" data-tab="calendar" onclick="switchTab('calendar')">
-            <span class="nav-icon">📅</span>
-            <span class="nav-label">Agenda</span>
-        </button>
-        <button class="nav-btn" data-tab="study" onclick="switchTab('study')">
-            <span class="nav-icon">📚</span>
-            <span class="nav-label" id="nav-center-label">Revisar</span>
-        </button>
-        <button class="nav-btn" data-tab="messages" onclick="switchTab('messages')">
-            <span class="nav-icon">💬</span>
-            <span class="nav-label">Mensagens</span>
-        </button>
-        <button class="nav-btn" data-tab="profile" onclick="switchTab('profile')">
-            <span class="nav-icon">👤</span>
-            <span class="nav-label">Perfil</span>
-        </button>
+        <button class="nav-btn active" data-tab="home" onclick="switchTab('home')"><span class="nav-icon">🏠</span><span class="nav-label">Inicio</span></button>
+        <button class="nav-btn" data-tab="calendar" onclick="switchTab('calendar')"><span class="nav-icon">📅</span><span class="nav-label">Agenda</span></button>
+        <button class="nav-btn" data-tab="study" onclick="switchTab('study')"><span class="nav-icon">📚</span><span class="nav-label" id="nav-center-label">Revisar</span></button>
+        <button class="nav-btn" data-tab="messages" onclick="switchTab('messages')"><span class="nav-icon">💬</span><span class="nav-label">Mensagens</span></button>
+        <button class="nav-btn" data-tab="profile" onclick="switchTab('profile')"><span class="nav-icon">👤</span><span class="nav-label">Perfil</span></button>
     </nav>
 
     <script src="app.js"></script>

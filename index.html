@@ -61,85 +61,13 @@
         <a class="card" href="docs/proposta-escolas.html">
             <div class="icon">📄</div>
             <h3>Proposta para Escolas</h3>
-            <p>Folheto A4 frente e verso para apresentação comercial a diretores e coordenadores pedagógicos.</p>
+            <p>Documento A4 para apresentação comercial a diretores e coordenadores pedagógicos.</p>
             <span class="tag tag-doc">Documento</span>
-        </a>
-
-        <a class="card" href="#" onclick="event.preventDefault(); alert('Arquivo Markdown — abra no editor do workspace para visualizar.')">
-            <div class="icon">💡</div>
-            <h3>Conceito do Produto</h3>
-            <p>Documento completo com visão, proposta de valor por persona, funcionalidades e stack recomendada.</p>
-            <span class="tag tag-strategy">Estratégia</span>
-        </a>
-
-        <a class="card" href="#" onclick="event.preventDefault(); alert('Arquivo Markdown — abra no editor do workspace para visualizar.')">
-            <div class="icon">🔍</div>
-            <h3>Análise de Discovery</h3>
-            <p>Síntese do framework Discovery — personas, Matriz CSD, axiomas, pain points e hipóteses validadas.</p>
-            <span class="tag tag-strategy">Pesquisa</span>
-        </a>
-
-        <a class="card" href="#" onclick="event.preventDefault(); alert('Arquivo Markdown — abra no editor do workspace para visualizar.')">
-            <div class="icon">📋</div>
-            <h3>Plano de Execução (PRP)</h3>
-            <p>Product Requirements Prompt — fases de implementação, arquitetura de arquivos e critérios de sucesso.</p>
-            <span class="tag tag-doc">Planejamento</span>
         </a>
     </div>
 
     <div class="footer">
-        Criado com <a href="https://codrsync.dev">codrsync</a> — Context Engineering Platform
+        ATP — Amanhã Tem Prova &nbsp;|&nbsp; EdTech para Escolas Particulares
     </div>
-
-    <div id="codrsync-tour-overlay" style="display:none;position:fixed;inset:0;z-index:9998;background:rgba(0,0,0,0.7);">
-        <div id="tour-card" style="position:fixed;bottom:30px;left:50%;transform:translateX(-50%);background:#1a1a2e;border:1px solid #6C63FF;border-radius:16px;padding:24px 32px;max-width:480px;width:90%;z-index:9999;text-align:center;">
-            <div id="tour-step-indicator" style="font-size:12px;color:#6C63FF;margin-bottom:8px;"></div>
-            <h3 id="tour-title" style="color:#fff;font-size:18px;margin-bottom:6px;"></h3>
-            <p id="tour-desc" style="color:#999;font-size:14px;line-height:1.5;margin-bottom:16px;"></p>
-            <div style="display:flex;gap:10px;justify-content:center;">
-                <button id="tour-prev" onclick="tourNav(-1)" style="padding:8px 20px;border-radius:8px;border:1px solid #2a2a4a;background:transparent;color:#999;cursor:pointer;font-size:13px;">Anterior</button>
-                <button id="tour-next" onclick="tourNav(1)" style="padding:8px 20px;border-radius:8px;border:none;background:#6C63FF;color:#fff;cursor:pointer;font-size:13px;font-weight:600;">Próximo</button>
-            </div>
-        </div>
-    </div>
-
-    <script>
-    (function(){
-        if(localStorage.getItem("atp-tour-done")) return;
-        var steps=[
-            {title:"Site Institucional",desc:"Landing page profissional para captação de escolas. Responsiva e pronta para publicar.",path:"site/index.html"},
-            {title:"App Mobile (PWA)",desc:"Protótipo interativo do app para alunos com dashboard, calendário e gamificação.",path:"app/index.html"},
-            {title:"Business Model Canvas",desc:"Modelo de negócio visual com todos os 9 blocos estratégicos do ATP.",path:"docs/bmc.html"},
-            {title:"Proposta Comercial",desc:"Folheto A4 pronto para impressão — ideal para reuniões com diretores de escolas.",path:"docs/proposta-escolas.html"},
-            {title:"Conceito do Produto",desc:"Documento estratégico com visão, personas, funcionalidades e stack técnica.",path:"conceito-produto.md"},
-            {title:"Análise Discovery",desc:"Síntese completa da pesquisa — personas validadas, matriz CSD, axiomas e hipóteses.",path:"analysis.md"},
-            {title:"Plano (PRP)",desc:"Roadmap estruturado com fases, arquitetura e critérios de sucesso.",path:"PRP.md"}
-        ];
-        var cur=0,overlay=document.getElementById("codrsync-tour-overlay");
-        function show(){
-            var s=steps[cur];
-            document.getElementById("tour-step-indicator").textContent="Passo "+(cur+1)+" de "+steps.length;
-            document.getElementById("tour-title").textContent=s.title;
-            document.getElementById("tour-desc").textContent=s.desc;
-            document.getElementById("tour-prev").style.display=cur===0?"none":"inline-block";
-            document.getElementById("tour-next").textContent=cur===steps.length-1?"Concluir":"Próximo";
-            document.querySelectorAll(".card").forEach(function(c){c.style.opacity="0.3";c.style.transform="";});
-            var cards=document.querySelectorAll(".card");
-            for(var i=0;i<cards.length;i++){if(cards[i].getAttribute("href")===s.path){cards[i].style.opacity="1";cards[i].style.transform="scale(1.05)";cards[i].scrollIntoView({behavior:"smooth",block:"center"});}}
-            try{window.parent.postMessage({type:"tour_step",step:cur,total:steps.length,title:s.title,desc:s.desc,artifactPath:s.path},"*");}catch(e){}
-        }
-        window.tourNav=function(d){
-            cur+=d;
-            if(cur>=steps.length){overlay.style.display="none";localStorage.setItem("atp-tour-done","1");document.querySelectorAll(".card").forEach(function(c){c.style.opacity="1";c.style.transform="";});return;}
-            if(cur<0)cur=0;
-            show();
-        };
-        window.addEventListener("message",function(e){
-            if(e.data&&e.data.type==="tour_goto"){cur=e.data.step;show();}
-            if(e.data&&e.data.type==="tour_restart"){cur=0;localStorage.removeItem("atp-tour-done");overlay.style.display="block";show();}
-        });
-        setTimeout(function(){overlay.style.display="block";show();},1500);
-    })();
-    </script>
 </body>
 </html>
