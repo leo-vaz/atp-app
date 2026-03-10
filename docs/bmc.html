@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATP — Business Model Canvas</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: #f0f2f5; color: #1a1a2e; }
+        .header { background: linear-gradient(135deg, #6C63FF, #3F3D9E); color: white; padding: 30px 40px; text-align: center; }
+        .header h1 { font-size: 28px; margin-bottom: 6px; }
+        .header p { opacity: 0.85; font-size: 14px; }
+        .canvas { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr 1fr; grid-template-rows: auto auto; gap: 2px; padding: 20px; max-width: 1400px; margin: 0 auto; background: #ddd; }
+        .block { background: white; padding: 16px; min-height: 220px; }
+        .block h3 { font-size: 13px; text-transform: uppercase; letter-spacing: 1px; color: #6C63FF; margin-bottom: 10px; padding-bottom: 8px; border-bottom: 2px solid #6C63FF; display: flex; align-items: center; gap: 6px; }
+        .block ul { list-style: none; padding: 0; }
+        .block li { font-size: 12.5px; line-height: 1.5; padding: 5px 0; border-bottom: 1px solid #f0f0f0; }
+        .block li:last-child { border-bottom: none; }
+        .block li strong { color: #3F3D9E; }
+        .partners { grid-column: 1; grid-row: 1; }
+        .activities { grid-column: 2; grid-row: 1; }
+        .value { grid-column: 3; grid-row: 1 / 3; background: #f8f7ff; border-left: 3px solid #6C63FF; }
+        .relationships { grid-column: 4; grid-row: 1; }
+        .segments { grid-column: 5; grid-row: 1; }
+        .resources { grid-column: 2; grid-row: 2; }
+        .channels { grid-column: 4; grid-row: 2; }
+        .costs { grid-column: 1 / 3; grid-row: 3; }
+        .revenue { grid-column: 4 / 6; grid-row: 3; }
+        .key-partners { grid-column: 1; grid-row: 2; }
+        .bottom-row { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; max-width: 1400px; margin: 0 auto; padding: 0 20px 20px; background: transparent; }
+        .bottom-block { background: white; padding: 16px; min-height: 140px; }
+        .bottom-block h3 { font-size: 13px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 10px; padding-bottom: 8px; border-bottom: 2px solid; display: flex; align-items: center; gap: 6px; }
+        .bottom-block.costs h3 { color: #e74c3c; border-color: #e74c3c; }
+        .bottom-block.revenue h3 { color: #27ae60; border-color: #27ae60; }
+        .bottom-block ul { list-style: none; padding: 0; }
+        .bottom-block li { font-size: 12.5px; line-height: 1.5; padding: 5px 0; border-bottom: 1px solid #f0f0f0; }
+        .bottom-block li:last-child { border-bottom: none; }
+        .market-data { max-width: 1400px; margin: 20px auto; padding: 0 20px 30px; }
+        .market-data h2 { font-size: 18px; color: #3F3D9E; margin-bottom: 12px; }
+        .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+        .stat { background: white; border-radius: 8px; padding: 20px; text-align: center; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+        .stat .number { font-size: 28px; font-weight: 700; color: #6C63FF; }
+        .stat .label { font-size: 12px; color: #666; margin-top: 4px; }
+        .icon { font-size: 16px; }
+        @media print { body { background: white; } .canvas { gap: 1px; padding: 10px; } .block { min-height: 180px; } }
+        @media (max-width: 768px) { .canvas { grid-template-columns: 1fr; } .value { grid-column: 1; grid-row: auto; } .stats { grid-template-columns: 1fr 1fr; } }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>ATP — Amanha Tem Prova</h1>
+        <p>Business Model Canvas | EdTech para Escolas Particulares EF II e EM</p>
+    </div>
+
+    <div class="canvas">
+        <div class="block partners">
+            <h3><span class="icon">🤝</span> Parcerias-Chave</h3>
+            <ul>
+                <li><strong>Editoras:</strong> Integrar conteudo didatico ao modulo de revisao</li>
+                <li><strong>SGAs existentes:</strong> ClassApp, Escola em Movimento, Sponte — integracoes via API</li>
+                <li><strong>Google for Education:</strong> Sincronizacao com Google Classroom e Calendar</li>
+                <li><strong>Escolas-piloto:</strong> 3-5 escolas parceiras para validacao e case studies</li>
+                <li><strong>Influenciadores educacionais:</strong> Professores com presenca digital</li>
+            </ul>
+        </div>
+
+        <div class="block activities">
+            <h3><span class="icon">⚙️</span> Atividades-Chave</h3>
+            <ul>
+                <li><strong>Desenvolvimento de produto:</strong> Iteracao continua baseada em feedback real</li>
+                <li><strong>Onboarding de escolas:</strong> Implementacao guiada com treinamento pratico</li>
+                <li><strong>Suporte pedagogico:</strong> Equipe que entende educacao, nao so tech</li>
+                <li><strong>Analise de dados:</strong> Gerar insights acionaveis para gestores</li>
+                <li><strong>Formacao continuada:</strong> Capacitar professores no uso natural da plataforma</li>
+            </ul>
+        </div>
+
+        <div class="block value">
+            <h3><span class="icon">💎</span> Proposta de Valor</h3>
+            <ul>
+                <li><strong>Para Alunos:</strong> Saber o que estudar, quando, e ver seu progresso real com gamificacao</li>
+                <li><strong>Para Professores:</strong> Reduzir 60%+ do retrabalho operacional e ter dados de cada aluno</li>
+                <li><strong>Para Pais:</strong> Acompanhar o filho com comunicacao contextualizada (nao generica)</li>
+                <li><strong>Para Coordenadores:</strong> Dashboard com indicadores acionaveis e alertas preventivos</li>
+                <li><strong>Para Diretores:</strong> ROI mensuravel e diferencial competitivo vs redes maiores</li>
+                <li style="margin-top:10px; padding-top:10px; border-top: 2px dashed #6C63FF; font-style: italic;"><strong>Diferencial:</strong> Plataforma centrada no APRENDIZADO (nao na gestao administrativa). UX por persona. Dados preventivos.</li>
+            </ul>
+        </div>
+
+        <div class="block relationships">
+            <h3><span class="icon">💬</span> Relacionamento</h3>
+            <ul>
+                <li><strong>Onboarding guiado:</strong> Implementacao com consultor pedagogico dedicado</li>
+                <li><strong>Suporte via chat:</strong> Resposta em tempo real durante horario escolar</li>
+                <li><strong>Comunidade:</strong> Forum de professores usuarios para troca de praticas</li>
+                <li><strong>Webinars mensais:</strong> Formacao continuada + novas features</li>
+                <li><strong>NPS trimestral:</strong> Pesquisa de satisfacao com todos os atores</li>
+            </ul>
+        </div>
+
+        <div class="block segments">
+            <h3><span class="icon">👥</span> Segmentos de Clientes</h3>
+            <ul>
+                <li><strong>Primario:</strong> Escolas particulares de EF II e EM (decisor: diretor/socio)</li>
+                <li><strong>Secundario:</strong> Coordenadores pedagogicos (influenciador interno)</li>
+                <li><strong>Usuario final:</strong> Professores, alunos e pais</li>
+                <li><strong>Perfil ideal:</strong> Escolas com 200-1500 alunos, sem plataforma integrada, abertas a inovacao</li>
+                <li><strong>Expansao futura:</strong> Redes escolares, escolas publicas (via parcerias)</li>
+            </ul>
+        </div>
+
+        <div class="block key-partners">
+            <h3><span class="icon">🔑</span> Recursos-Chave</h3>
+            <ul>
+                <li><strong>Equipe de produto:</strong> Devs full-stack + UX designer com experiencia em educacao</li>
+                <li><strong>Dados pedagogicos:</strong> Base de conhecimento de padroes de aprendizagem</li>
+                <li><strong>Infra cloud:</strong> AWS/GCP para escalabilidade</li>
+                <li><strong>Propriedade intelectual:</strong> Algoritmos de predicao de risco e gamificacao</li>
+                <li><strong>Rede de escolas-piloto:</strong> Feedback loop constante</li>
+            </ul>
+        </div>
+
+        <div class="block activities">
+            <h3><span class="icon">📢</span> Canais</h3>
+            <ul>
+                <li><strong>Venda direta:</strong> Inside sales para escolas com demo personalizada</li>
+                <li><strong>Freemium (professor):</strong> Viralidade bottom-up — professor leva para a escola</li>
+                <li><strong>Eventos educacionais:</strong> Bett Educar, congressos regionais</li>
+                <li><strong>Marketing digital:</strong> Conteudo para gestores escolares (LinkedIn, blog)</li>
+                <li><strong>Indicacao:</strong> Programa de referral entre escolas</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="bottom-row">
+        <div class="bottom-block costs">
+            <h3><span class="icon">💰</span> Estrutura de Custos</h3>
+            <ul>
+                <li><strong>Equipe (60%):</strong> Desenvolvimento, suporte, vendas, pedagogico</li>
+                <li><strong>Infra cloud (15%):</strong> Servidores, banco de dados, CDN</li>
+                <li><strong>Marketing (15%):</strong> Aquisicao de clientes, eventos, conteudo</li>
+                <li><strong>Operacional (10%):</strong> Ferramentas, escritorio, juridico</li>
+                <li><strong>CAC estimado:</strong> R$ 2.000-5.000 por escola</li>
+                <li><strong>Breakeven:</strong> ~200 escolas (a R$ 10/aluno, 500 alunos media)</li>
+            </ul>
+        </div>
+        <div class="bottom-block revenue">
+            <h3><span class="icon">📈</span> Fontes de Receita</h3>
+            <ul>
+                <li><strong>SaaS por aluno/mes:</strong> R$ 5-15/aluno (principal)</li>
+                <li><strong>Setup fee:</strong> R$ 2.000-10.000 por escola (onboarding + integracao)</li>
+                <li><strong>Upsell features:</strong> Modulos premium (IA preditiva, relatorios avancados)</li>
+                <li><strong>Modelo anual:</strong> 20% desconto → previsibilidade de receita</li>
+                <li><strong>Meta 3 anos:</strong> 500 escolas, 150k alunos, ARR R$ 18-22.5M</li>
+                <li><strong>LTV/CAC target:</strong> > 3x (payback em 4-6 meses)</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="market-data">
+        <h2>Dados do Mercado EdTech Brasil</h2>
+        <div class="stats">
+            <div class="stat">
+                <div class="number">40k+</div>
+                <div class="label">Escolas particulares no Brasil</div>
+            </div>
+            <div class="stat">
+                <div class="number">9M+</div>
+                <div class="label">Alunos em escolas privadas</div>
+            </div>
+            <div class="stat">
+                <div class="number">R$ 4.5B+</div>
+                <div class="label">Mercado EdTech Brasil (2024)</div>
+            </div>
+            <div class="stat">
+                <div class="number">32%</div>
+                <div class="label">Crescimento anual do setor</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

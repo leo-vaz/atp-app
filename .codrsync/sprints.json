@@ -1,0 +1,108 @@
+{
+  "currentSprint": {
+    "id": "sprint-1",
+    "number": 1,
+    "name": "ATP - Amanhã Tem Prova - Full Package",
+    "goal": "Criar todos os artefatos necessários para pitch a investidores: conceito de produto, BMC, app, site, proposta, folheto e pitch deck",
+    "status": "active",
+    "startDate": "2026-03-04",
+    "endDate": "2026-03-11",
+    "durationWeeks": 1,
+    "stories": [
+      {
+        "id": "S-001",
+        "title": "Evolução do Conceito de Produto",
+        "status": "done",
+        "points": 5,
+        "priority": "critical",
+        "description": "Sintetizar discovery em conceito de produto claro",
+        "tags": [
+          "strategy",
+          "discovery"
+        ],
+        "completedAt": "2026-03-04T23:25:20.583Z"
+      },
+      {
+        "id": "S-002",
+        "title": "Business Model Canvas",
+        "status": "done",
+        "points": 3,
+        "priority": "high",
+        "description": "Criar/atualizar BMC com insights do discovery",
+        "tags": [
+          "strategy",
+          "business"
+        ],
+        "completedAt": "2026-03-04T23:26:28.127Z"
+      },
+      {
+        "id": "S-003",
+        "title": "App Mobile ATP",
+        "status": "done",
+        "points": 8,
+        "priority": "critical",
+        "description": "Protótipo funcional do app Amanhã Tem Prova",
+        "tags": [
+          "development",
+          "mobile"
+        ],
+        "completedAt": "2026-03-04T23:29:20.859Z"
+      },
+      {
+        "id": "S-004",
+        "title": "Site Institucional",
+        "status": "done",
+        "points": 5,
+        "priority": "high",
+        "description": "Landing page de marketing para escolas",
+        "tags": [
+          "development",
+          "marketing"
+        ],
+        "completedAt": "2026-03-04T23:31:50.901Z"
+      },
+      {
+        "id": "S-005",
+        "title": "Proposta para Escolas",
+        "status": "done",
+        "points": 3,
+        "priority": "high",
+        "description": "Documento comercial para escolas particulares",
+        "tags": [
+          "sales",
+          "document"
+        ],
+        "completedAt": "2026-03-04T23:33:11.392Z"
+      },
+      {
+        "id": "S-006",
+        "title": "Folheto A4",
+        "status": "in_progress",
+        "points": 2,
+        "priority": "medium",
+        "description": "Material de marketing impresso",
+        "tags": [
+          "marketing",
+          "design"
+        ]
+      },
+      {
+        "id": "S-007",
+        "title": "Pitch Deck Investidores",
+        "status": "todo",
+        "points": 5,
+        "priority": "critical",
+        "description": "Apresentação completa para investidores",
+        "tags": [
+          "pitch",
+          "investor"
+        ]
+      }
+    ],
+    "createdAt": "2026-03-04T23:20:24.720Z"
+  },
+  "backlog": [],
+  "sprints": [],
+  "velocityHistory": [],
+  "nextStoryNumber": 8
+}

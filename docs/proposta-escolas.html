@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATP — Proposta Comercial para Escolas</title>
+    <style>
+        @page { size: A4; margin: 20mm; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', system-ui, sans-serif; color: #1a1a2e; line-height: 1.6; max-width: 800px; margin: 0 auto; padding: 20px; background: #f5f5f5; }
+        .page { background: white; padding: 48px; margin-bottom: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); border-radius: 4px; page-break-after: always; }
+        .page:last-child { page-break-after: auto; }
+
+        /* Cover */
+        .cover { text-align: center; display: flex; flex-direction: column; justify-content: center; min-height: 90vh; }
+        .cover-logo { font-size: 80px; margin-bottom: 20px; }
+        .cover h1 { font-size: 42px; font-weight: 800; color: #6C63FF; margin-bottom: 8px; }
+        .cover .tagline { font-size: 18px; color: #6b7280; margin-bottom: 48px; }
+        .cover-divider { width: 80px; height: 4px; background: #6C63FF; margin: 0 auto 48px; border-radius: 2px; }
+        .cover h2 { font-size: 24px; font-weight: 700; margin-bottom: 8px; }
+        .cover .cover-sub { font-size: 16px; color: #6b7280; margin-bottom: 32px; }
+        .cover-meta { font-size: 13px; color: #999; margin-top: 48px; }
+        .cover-badge { display: inline-block; padding: 8px 24px; border: 2px solid #6C63FF; border-radius: 30px; color: #6C63FF; font-weight: 600; font-size: 14px; }
+
+        /* Section Headers */
+        .section-num { font-size: 48px; font-weight: 800; color: #e8e6ff; margin-bottom: -10px; }
+        .section-title { font-size: 24px; font-weight: 700; color: #6C63FF; margin-bottom: 6px; }
+        .section-sub { font-size: 14px; color: #6b7280; margin-bottom: 24px; }
+
+        /* Typography */
+        h3 { font-size: 17px; font-weight: 700; margin: 20px 0 8px; }
+        p { font-size: 14px; margin-bottom: 12px; }
+        .highlight-box { background: #f8f7ff; border-left: 4px solid #6C63FF; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .highlight-box p { margin: 0; font-style: italic; }
+        .stat-row { display: flex; gap: 16px; margin: 20px 0; }
+        .stat-box { flex: 1; background: #f8f7ff; padding: 16px; border-radius: 8px; text-align: center; }
+        .stat-box .num { font-size: 28px; font-weight: 800; color: #6C63FF; }
+        .stat-box .label { font-size: 11px; color: #6b7280; }
+
+        /* Tables */
+        table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 13px; }
+        th { background: #6C63FF; color: white; padding: 10px 14px; text-align: left; font-weight: 600; }
+        td { padding: 10px 14px; border-bottom: 1px solid #eee; }
+        tr:nth-child(even) { background: #fafafa; }
+
+        /* Persona cards */
+        .persona-row { display: flex; gap: 16px; margin: 16px 0; }
+        .persona-mini { flex: 1; padding: 16px; border-radius: 8px; border: 1px solid #e5e7eb; }
+        .persona-mini .icon { font-size: 24px; margin-bottom: 6px; }
+        .persona-mini strong { display: block; font-size: 13px; margin-bottom: 4px; }
+        .persona-mini span { font-size: 11px; color: #6b7280; line-height: 1.4; }
+
+        /* Feature list */
+        .feature-list { list-style: none; }
+        .feature-list li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; font-size: 14px; padding-left: 28px; position: relative; }
+        .feature-list li::before { content: '✓'; position: absolute; left: 0; color: #4CAF50; font-weight: 700; }
+
+        /* Pricing */
+        .pricing-grid { display: flex; gap: 16px; margin: 20px 0; }
+        .price-card { flex: 1; padding: 20px; border-radius: 12px; border: 2px solid #e5e7eb; text-align: center; }
+        .price-card.featured { border-color: #6C63FF; background: #f8f7ff; }
+        .price-card h4 { font-size: 16px; margin-bottom: 4px; }
+        .price-card .price { font-size: 28px; font-weight: 800; color: #6C63FF; margin: 8px 0; }
+        .price-card .price-unit { font-size: 12px; color: #6b7280; }
+        .price-card ul { list-style: none; text-align: left; font-size: 12px; margin-top: 12px; }
+        .price-card li { padding: 4px 0; }
+
+        /* Timeline */
+        .timeline { margin: 20px 0; }
+        .timeline-item { display: flex; gap: 16px; margin-bottom: 16px; }
+        .timeline-dot { width: 32px; height: 32px; border-radius: 50%; background: #6C63FF; color: white; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 700; flex-shrink: 0; }
+        .timeline-content strong { display: block; font-size: 14px; }
+        .timeline-content span { font-size: 12px; color: #6b7280; }
+
+        @media print { body { background: white; padding: 0; } .page { box-shadow: none; margin: 0; padding: 40px; } }
+    </style>
+</head>
+<body>
+    <!-- Page 1: Cover -->
+    <div class="page cover">
+        <div>
+            <div class="cover-logo">📚</div>
+            <h1>ATP</h1>
+            <p class="tagline">Amanha Tem Prova</p>
+            <div class="cover-divider"></div>
+            <h2>Proposta Comercial</h2>
+            <p class="cover-sub">Plataforma educacional que conecta escola, aluno e familia em torno do aprendizado real</p>
+            <div class="cover-badge">Escolas Particulares — EF II e EM</div>
+            <p class="cover-meta">Documento Confidencial • Marco 2026</p>
+        </div>
+    </div>
+
+    <!-- Page 2: The Problem -->
+    <div class="page">
+        <div class="section-num">01</div>
+        <div class="section-title">O Problema</div>
+        <div class="section-sub">Por que escolas precisam do ATP</div>
+
+        <div class="highlight-box">
+            <p>"Sem leitura estrategica dos dados pedagogicos, escolas nao tem clareza dos problemas prioritarios. A gestao nao consegue ter um plano estrategico claro, tornando a operacao reativa e sobrecarregando docentes."</p>
+        </div>
+
+        <h3>Diagnostico baseado em pesquisa real</h3>
+        <p>Conduzimos pesquisa com 5 perfis de atores educacionais (professores, alunos, pais, coordenadores e diretores) e identificamos 3 problemas estruturais:</p>
+
+        <table>
+            <tr><th>Problema</th><th>Impacto</th><th>Quem sofre</th></tr>
+            <tr><td>Dados dispersos sem fonte unica de verdade</td><td>Gestao reativa, decisoes por intuicao</td><td>Coordenacao, Diretoria</td></tr>
+            <tr><td>Comunicacao fragmentada (multiplos canais)</td><td>Pais desinformados, problemas descobertos tarde</td><td>Pais, Alunos</td></tr>
+            <tr><td>Sobrecarga operacional docente</td><td>Pouco tempo para ensinar, alta rotatividade</td><td>Professores, Escola</td></tr>
+            <tr><td>Ferramentas complexas e mal integradas</td><td>Baixa adocao, investimento desperdicado</td><td>Todos os atores</td></tr>
+            <tr><td>Falta de engajamento do aluno</td><td>Conteudo abstrato, desorganizacao, ansiedade</td><td>Alunos, Pais</td></tr>
+        </table>
+
+        <div class="stat-row">
+            <div class="stat-box"><div class="num">73%</div><div class="label">dos professores relatam sobrecarga com atividades manuais</div></div>
+            <div class="stat-box"><div class="num">68%</div><div class="label">dos pais so descobrem problemas no final do bimestre</div></div>
+            <div class="stat-box"><div class="num">45%</div><div class="label">das escolas usam 3+ sistemas desconectados</div></div>
+        </div>
+    </div>
+
+    <!-- Page 3: The Solution -->
+    <div class="page">
+        <div class="section-num">02</div>
+        <div class="section-title">A Solucao ATP</div>
+        <div class="section-sub">Uma plataforma, cinco experiencias</div>
+
+        <p>O ATP e uma plataforma educacional centrada no <strong>aprendizado real</strong> — nao apenas na gestao administrativa. Cada ator ve uma interface otimizada para seu contexto, com dados inteligentes e comunicacao contextualizada.</p>
+
+        <div class="persona-row">
+            <div class="persona-mini">
+                <div class="icon">🎓</div>
+                <strong>Aluno</strong>
+                <span>Calendario de provas, revisao inteligente, gamificacao com proposito</span>
+            </div>
+            <div class="persona-mini">
+                <div class="icon">👩‍🏫</div>
+                <strong>Professor</strong>
+                <span>Lancamento rapido, dashboard de turma, alertas de alunos em risco</span>
+            </div>
+            <div class="persona-mini">
+                <div class="icon">👨‍👩‍👧</div>
+                <strong>Pais</strong>
+                <span>Status do filho, alertas preventivos, calculadora de media</span>
+            </div>
+        </div>
+        <div class="persona-row">
+            <div class="persona-mini">
+                <div class="icon">📋</div>
+                <strong>Coordenador</strong>
+                <span>Indicadores acionaveis, identificacao de risco, relatorios automaticos</span>
+            </div>
+            <div class="persona-mini">
+                <div class="icon">🏫</div>
+                <strong>Diretor</strong>
+                <span>ROI mensuravel, KPIs de aprendizagem, diferencial competitivo</span>
+            </div>
+        </div>
+
+        <h3>Funcionalidades Core</h3>
+        <ul class="feature-list">
+            <li><strong>Calendario Unificado:</strong> Provas, trabalhos, eventos — notificacoes automaticas para alunos e pais</li>
+            <li><strong>Dashboard Inteligente:</strong> Adaptado por persona com indicadores acionaveis e alertas preventivos</li>
+            <li><strong>Comunicacao Contextualizada:</strong> Mensagens sobre O SEU FILHO, nao genericas. Canal unico escola-familia</li>
+            <li><strong>Revisao Inteligente:</strong> Conteudo pre-prova, flashcards, exercicios adaptativos, gamificacao</li>
+            <li><strong>Gestao Pedagogica:</strong> Lancamento rapido (presenca, notas), recuperacao diagnostica</li>
+            <li><strong>Predicao de Risco:</strong> Identificacao precoce de alunos em risco de evasao ou baixo rendimento</li>
+        </ul>
+    </div>
+
+    <!-- Page 4: Differentials + Results -->
+    <div class="page">
+        <div class="section-num">03</div>
+        <div class="section-title">Diferenciais e Resultados Esperados</div>
+        <div class="section-sub">Por que o ATP e diferente de qualquer SGA</div>
+
+        <table>
+            <tr><th>Diferencial ATP</th><th>SGAs Tradicionais</th></tr>
+            <tr><td>Centrado no APRENDIZADO</td><td>Centrado na gestao administrativa</td></tr>
+            <tr><td>Dados PREVENTIVOS (alerta antes da crise)</td><td>Dados retroativos (so mostra o que ja aconteceu)</td></tr>
+            <tr><td>UX por PERSONA (cada ator ve o que precisa)</td><td>Tela unica e complexa para todos</td></tr>
+            <tr><td>Simplicidade RADICAL (30 segundos para usar)</td><td>Treinamento de 2+ horas</td></tr>
+            <tr><td>Comunicacao CONTEXTUALIZADA</td><td>Mensagens genericas em massa</td></tr>
+            <tr><td>Gamificacao com PROPOSITO pedagogico</td><td>Sem engajamento do aluno</td></tr>
+        </table>
+
+        <h3>Resultados Esperados (primeiros 6 meses)</h3>
+        <div class="stat-row">
+            <div class="stat-box"><div class="num">-60%</div><div class="label">retrabalho operacional docente</div></div>
+            <div class="stat-box"><div class="num">3x</div><div class="label">mais engajamento das familias</div></div>
+            <div class="stat-box"><div class="num">-40%</div><div class="label">reclamacoes de pais</div></div>
+        </div>
+        <div class="stat-row">
+            <div class="stat-box"><div class="num">+25%</div><div class="label">engajamento do aluno com estudos</div></div>
+            <div class="stat-box"><div class="num">-30%</div><div class="label">tempo em reunioes de alinhamento</div></div>
+            <div class="stat-box"><div class="num">100%</div><div class="label">dados centralizados em uma plataforma</div></div>
+        </div>
+
+        <div class="highlight-box">
+            <p>"O ATP nao e mais uma ferramenta. E a unica ferramenta que sua escola vai precisar para conectar dados, pessoas e aprendizado."</p>
+        </div>
+    </div>
+
+    <!-- Page 5: Pricing + Next Steps -->
+    <div class="page">
+        <div class="section-num">04</div>
+        <div class="section-title">Investimento e Proximos Passos</div>
+        <div class="section-sub">Planos flexiveis para cada realidade</div>
+
+        <div class="pricing-grid">
+            <div class="price-card">
+                <h4>Essencial</h4>
+                <div class="price">R$ 5-8</div>
+                <div class="price-unit">por aluno / mes</div>
+                <ul>
+                    <li>✓ Calendario Unificado</li>
+                    <li>✓ Comunicacao Escola-Familia</li>
+                    <li>✓ Dashboard Basico</li>
+                    <li>✓ App Mobile (iOS + Android)</li>
+                </ul>
+            </div>
+            <div class="price-card featured">
+                <h4>Profissional ⭐</h4>
+                <div class="price">R$ 10-15</div>
+                <div class="price-unit">por aluno / mes</div>
+                <ul>
+                    <li>✓ Tudo do Essencial</li>
+                    <li>✓ Revisao Inteligente</li>
+                    <li>✓ Gamificacao</li>
+                    <li>✓ Predicao de Risco</li>
+                    <li>✓ Relatorios Avancados</li>
+                </ul>
+            </div>
+            <div class="price-card">
+                <h4>Enterprise</h4>
+                <div class="price">Sob consulta</div>
+                <div class="price-unit">para redes escolares</div>
+                <ul>
+                    <li>✓ Tudo do Profissional</li>
+                    <li>✓ API + Integracoes</li>
+                    <li>✓ Suporte Dedicado</li>
+                    <li>✓ Benchmarking entre unidades</li>
+                </ul>
+            </div>
+        </div>
+
+        <p style="text-align:center; font-size:13px; color:#6b7280; margin-bottom:24px;">Todos os planos incluem: 1 mes gratis para piloto | Desconto de 20% no plano anual | Treinamento incluso</p>
+
+        <h3>Implementacao em 4 Semanas</h3>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-dot">1</div>
+                <div class="timeline-content">
+                    <strong>Semana 1 — Setup e Integracao</strong>
+                    <span>Configuracao da plataforma, importacao de dados, integracao com sistemas existentes</span>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot">2</div>
+                <div class="timeline-content">
+                    <strong>Semana 2 — Treinamento de Professores</strong>
+                    <span>Formacao pratica com cenarios reais. Foco em economia de tempo, nao em complexidade</span>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot">3</div>
+                <div class="timeline-content">
+                    <strong>Semana 3 — Ativacao de Alunos e Pais</strong>
+                    <span>Onboarding guiado, ativacao de comunicacao, primeiros dados fluindo</span>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot">4</div>
+                <div class="timeline-content">
+                    <strong>Semana 4 — Acompanhamento e Ajustes</strong>
+                    <span>Metricas de adocao, ajustes finos, primeiro relatorio de resultados</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="highlight-box" style="text-align: center;">
+            <p><strong>Proximo passo:</strong> Agende uma demonstracao personalizada com os dados da sua escola.</p>
+            <p style="margin-top: 8px; font-size: 16px;"><strong>contato@amanhaTemProva.com.br</strong> | <strong>(11) 99999-0000</strong></p>
+        </div>
+    </div>
+</body>
+</html>
